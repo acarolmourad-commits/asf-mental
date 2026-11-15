@@ -1,163 +1,80 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ASF Mental — ASF</title>
-<meta name="description" content="Práticas de visualização, foco e bem-estar emocional para surfistas, com orientações de segurança e respeito aos limites individuais.">
-<style>
-:root{--rosa:#ff4d8d;--roxo:#7b2ff7;--areia:#fff5ec;--mar:#00c2cb}
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:linear-gradient(160deg,#fff5ec,#ffe3f1 60%,#e0f7fa);min-height:100vh;color:#333}
-header{background:linear-gradient(90deg,var(--rosa),var(--roxo));color:#fff;padding:2rem 1rem;text-align:center}
-header h1{font-size:2rem} header p{opacity:.9;margin-top:.4rem}
-nav{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;padding:.8rem;background:#fff;box-shadow:0 2px 8px #0001;position:sticky;top:0;z-index:10}
-nav a{background:var(--areia);border:1px solid #ffd3e6;color:#c2185b;padding:.3rem .7rem;border-radius:20px;font-size:.78rem;text-decoration:none}
-nav a:hover{background:var(--rosa);color:#fff}
-.skip-link{position:absolute;left:-9999px;top:auto;background:#fff;color:#6330b5;padding:.7rem;z-index:20000}
-.skip-link:focus{left:1rem;top:1rem}
-:focus-visible{outline:3px solid #006b78;outline-offset:3px}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-@media(max-width:520px){header{padding:1.4rem .8rem}header h1{font-size:1.7rem}.card{padding:1.1rem}.xp{bottom:.5rem;right:.5rem}}
-main{max-width:760px;margin:1.5rem auto;padding:0 1rem}
-.card{background:#fff;border-radius:16px;padding:1.4rem;box-shadow:0 4px 16px #7b2ff720;margin-bottom:1.2rem}
-.card h2{color:var(--roxo);margin-bottom:.6rem;font-size:1.2rem}
-button{background:linear-gradient(90deg,var(--rosa),var(--roxo));color:#fff;border:none;padding:.6rem 1.2rem;border-radius:24px;font-size:1rem;cursor:pointer}
-button:hover{opacity:.85}
-input,select,textarea{padding:.5rem;border:1px solid #ddd;border-radius:10px;width:100%;margin:.3rem 0;font-size:1rem}
-.xp{position:fixed;bottom:1rem;right:1rem;background:#fff;border:2px solid var(--rosa);border-radius:24px;padding:.4rem 1rem;font-weight:bold;color:var(--roxo);box-shadow:0 4px 12px #0002}
-footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
-
-/* Guia Mental de Competidora */
-#mental-de-competidora,#visualizacao-guiada{scroll-margin-top:8rem}
-#mental-de-competidora p,#mental-de-competidora li{line-height:1.7;margin:.7rem 0}
-#mental-de-competidora h3{font-size:1.05rem;color:var(--roxo);margin:1.2rem 0 .4rem}
-#mental-de-competidora ol{padding-left:1.4rem}
-#mental-de-competidora a{color:#6330b5;text-decoration:underline;text-underline-offset:3px}
-#mental-de-competidora a:focus-visible{outline:3px solid var(--mar);outline-offset:4px}
-.guide-label{font-size:.8rem;font-weight:700;color:#6330b5}
-.guide-actions{font-weight:600}
-</style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#30264f">
+<title>ASF Mental — foco, confiança e bem-estar no surf</title>
+<meta name="description" content="Práticas educativas de visualização, foco e autocuidado para surfistas. Exercícios seguros em terra firme, com respeito aos limites individuais.">
 <link rel="canonical" href="https://acarolmourad-commits.github.io/asf-mental/">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"ASF Mental","url":"https://acarolmourad-commits.github.io/asf-mental/","applicationCategory":"SportsApplication","operatingSystem":"Web","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"ASF — Associação Surf Feminino","url":"https://acarolmourad-commits.github.io/asf-app/"}}
-</script>
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="ASF Mental — ASF">
-    <meta property="og:description" content="Mindset, respiração e psicologia do esporte para surfistas">
-    <meta property="og:url" content="https://acarolmourad-commits.github.io/asf-mental/">
-<meta property="og:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-mental.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-mental.jpg">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1643806355443576" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="https://acarolmourad-commits.github.io/asf-app/asf-site-redesign.css">
+<meta property="og:type" content="website"><meta property="og:title" content="ASF Mental — foco, confiança e bem-estar no surf"><meta property="og:description" content="Visualização, foco e autocuidado para surfistas, com práticas seguras e respeitando seus limites."><meta property="og:url" content="https://acarolmourad-commits.github.io/asf-mental/"><meta property="og:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-mental.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-mental.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ASF Mental","url":"https://acarolmourad-commits.github.io/asf-mental/","applicationCategory":"SportsApplication","operatingSystem":"Web","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"ASF — Associação Surf Feminino","url":"https://asf.surf/"}}</script>
+<link rel="stylesheet" href="https://acarolmourad-commits.github.io/asf-app/asf-site-redesign.css">
+<style>
+:root{--plum:#30264f;--plum2:#514078;--pink:#d94d91;--lilac:#f1eafa;--rose:#fff0f5;--sand:#faf8fc;--ink:#302b3c;--muted:#716b7d;--line:#e8e1ef;--teal:#287b7b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--sand);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:#64459a;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid #e3a52d;outline-offset:3px}.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.7rem;z-index:1000}.skip:focus{left:1rem}.hero{background:linear-gradient(135deg,var(--plum),#674b86 65%,#b34d87);color:#fff;padding:1rem max(1rem,calc((100% - 1000px)/2)) 3rem}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem}.top a{color:#fff;text-decoration:none;font-weight:700;font-size:.86rem}.hero-content{max-width:1000px;margin:2.2rem auto 0}.eyebrow{text-transform:uppercase;letter-spacing:.15em;color:#f4cde1;font-weight:800;font-size:.75rem}.hero h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.05;margin:.5rem 0}.hero p{max-width:660px;color:#f4edf8;font-size:1.05rem;margin:.8rem 0 0}.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}.hero-tags span{border:1px solid #ffffff55;background:#ffffff18;border-radius:99px;padding:.35rem .7rem;font-size:.78rem}
+main{max-width:1000px;margin:-1.2rem auto 0;padding:0 1rem 2rem;position:relative}.notice{background:#fff;border:1px solid var(--line);border-left:5px solid var(--pink);border-radius:1rem;padding:1rem 1.2rem;box-shadow:0 8px 24px #30264f0c}.notice h2{margin:0 0 .35rem;font-size:1.1rem;color:var(--plum)}.notice p{margin:.3rem 0;font-size:.9rem}.notice strong{color:var(--plum)}
+.section-title{margin:2rem 0 .8rem}.section-title h2{margin:0;color:var(--plum);font-size:1.55rem}.section-title p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:1.1rem;padding:clamp(1rem,3vw,1.5rem);margin-top:1rem;box-shadow:0 4px 18px #30264f08}.card h2{margin:0 0 .5rem;color:var(--plum);font-size:1.25rem}.card h3{margin:1rem 0 .3rem;color:var(--plum2);font-size:1rem}.card p,.card li{font-size:.94rem}.card ul,.card ol{padding-left:1.3rem}.card li+li{margin-top:.3rem}.eyeline{font-size:.76rem;color:var(--pink);font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.guide{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem}.guide h3{margin:0 0 .35rem;color:var(--plum)}.guide p{margin:.25rem 0;font-size:.9rem}.guide small{color:var(--muted)}
+.timer-card{background:linear-gradient(145deg,#34284f,#574276);color:#fff;text-align:center}.timer-card h2{color:#fff}.timer-card p{color:#f1eafa}.timer-display{font-size:clamp(3rem,12vw,4.5rem);font-weight:850;letter-spacing:.04em;line-height:1.2;margin:1rem 0}.timer-message{min-height:3.2rem;max-width:550px;margin:0 auto 1rem!important}.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem}.actions button,.primary-btn{border:0;border-radius:99px;padding:.75rem 1.25rem;background:#fff;color:var(--plum);font:inherit;font-weight:800;cursor:pointer}.actions button.primary-btn{background:#f4a8cf;color:#3d2445}.actions button:disabled{opacity:.45;cursor:not-allowed}
+.affirmation{background:var(--rose);border-color:#f5d7e6;text-align:center}.affirmation blockquote{margin:.8rem 0;color:var(--plum);font-size:1.2rem;font-weight:700}.soft-button{background:var(--plum);color:#fff;border:0;border-radius:99px;padding:.7rem 1.1rem;font:inherit;font-weight:750;cursor:pointer}
+.xp{position:fixed;right:1rem;bottom:1rem;background:#fff;border:1px solid #e5c8db;border-radius:99px;padding:.55rem .9rem;font-weight:850;color:var(--plum);box-shadow:0 4px 16px #30264f22;z-index:20}
+.callout{background:var(--lilac);border-radius:.8rem;padding:.85rem 1rem;font-size:.9rem;margin-top:.8rem}.callout.warning{background:#fff3e2;border-left:4px solid #c68123}.links{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.8rem}.links a{font-weight:750}.progress-note{font-size:.82rem;color:var(--muted)}
+footer{background:var(--plum);color:#e9e0f0;text-align:center;padding:1.5rem 1rem;font-size:.84rem}footer a{color:#f4b8d7}
+@media(max-width:650px){.hero{padding:1rem 1rem 2.5rem}.hero-content{margin-top:1.6rem}.guide-grid{grid-template-columns:1fr}.top{align-items:flex-start}.xp{right:.6rem;bottom:.6rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-<header><h1>🧠 ASF Mental</h1><p>Mindset, respiração e psicologia do esporte para surfistas</p></header>
-
-<a class="skip-link" href="#mental-de-competidora">Pular para o conteúdo</a>
-<main>
-<section class="card" aria-label="Aviso importante"><h2>💜 Cuidado em primeiro lugar</h2><p>Este espaço reúne exercícios educativos de foco, visualização e autocuidado. Não oferece diagnóstico, tratamento ou atendimento psicológico e não substitui profissionais qualificados. Se uma prática aumentar o desconforto, interrompa. Em sofrimento persistente, procure apoio profissional. Em emergência ou risco imediato, procure um serviço de urgência; no Brasil, SAMU 192. O CVV atende pelo 188.</p><p><strong>Segurança no surf:</strong> não faça exercícios de respiração, visualização ou meditação dentro da água, durante a remada ou em situação que exija atenção ao mar.</p></section>
-<section class="card" id="mental-de-competidora" aria-labelledby="mental-guia-titulo">
-<p class="guide-label">📖 GUIA · ASF MENTAL</p>
-<h2 id="mental-guia-titulo">🧠 Mental de Competidora: Técnicas de Visualização</h2>
-<p>Um roteiro de preparação mental para treinar atenção, confiança e resposta aos imprevistos. Não é preciso imaginar uma bateria perfeita: pratique decisões realistas e aquilo que está sob seu controle.</p>
-<h3>1. Filme mental: visualize o processo</h3>
-<p>Em casa ou sentada em um local seguro em terra firme, imagine uma sequência em primeira pessoa: observar o mar, escolher o posicionamento, remar, levantar e conduzir uma manobra compatível com seu nível. Perceba os sons, os movimentos e a sensação de equilíbrio. Termine imaginando como retomar o foco depois de uma queda ou de uma onda perdida.</p>
-<p>Reserve de 2 a 5 minutos antes de dormir ou antes da competição. Use o <a href="#visualizacao-guiada">timer de visualização guiada de 2 minutos</a> deste app para começar; mantenha a respiração natural.</p>
-<h3>2. Respiração confortável, somente fora da água</h3>
-<p>Experimente alguns ciclos de respiração lenta e confortável, sem forçar ou prender o ar. Para praticar com timer e conhecer as técnicas, acesse o <a href="https://acarolmourad-commits.github.io/asf-respira/">ASF Respira</a>. Se optar pela respiração box (4-4-4-4), as pausas são opcionais: adapte ou evite se houver desconforto.</p>
-<p><strong>Segurança:</strong> faça exercícios respiratórios e visualizações de olhos fechados somente fora da água, em local seguro. Não pratique retenções ou hiperventilação no mar. Pare se sentir tontura ou falta de ar. Essas práticas não substituem acompanhamento psicológico ou médico e não garantem redução de ansiedade ou resultados esportivos.</p>
-<h3>3. Ancoragem positiva</h3>
-<p>Recorde uma sessão em que você se sentiu preparada e presente. Associe essa lembrança a um gesto simples, como encostar a mão no peito, e a uma palavra-chave, como “presença”. Repita no treino e use antes da bateria como lembrete de confiança, sem exigir um estado emocional perfeito.</p>
-<h3>4. Foco no processo, não no resultado</h3>
-<p>Troque “preciso ganhar” por uma ação observável: “vou ler o mar antes de remar”, “vou escolher uma onda adequada” ou “vou recuperar o foco após cada tentativa”. Defina uma ou duas metas compatíveis com as condições e com seu nível. Um bom processo não garante vitória; ele ajuda a orientar suas escolhas.</p>
-<h3>5. Rotina pré-bateria: um roteiro de 15 minutos</h3>
-<ol>
-<li><strong>15 minutos antes:</strong> confira as condições, o equipamento e o plano; faça alguns ciclos confortáveis de respiração em terra firme.</li>
-<li><strong>10 minutos antes:</strong> aqueça progressivamente, sem forçar alongamentos, de acordo com sua preparação.</li>
-<li><strong>5 minutos antes:</strong> visualize a sequência de decisões e como responder a um imprevisto. Use o timer de 2 minutos se for útil.</li>
-<li><strong>2 minutos antes:</strong> use sua âncora positiva e relembre uma meta de processo.</li>
-<li><strong>Hora da bateria:</strong> mantenha os olhos abertos, respeite as condições e ajuste o plano. Segurança vem antes do desempenho.</li>
-</ol>
-<p>Depois da bateria, registre uma decisão que funcionou e um aprendizado para o próximo treino. Ajuste o roteiro à sua realidade e às orientações da equipe técnica.</p>
-<p class="guide-actions"><a href="#visualizacao-guiada">Começar a visualização de 2 minutos ↓</a> · <a href="https://asf.surf/">Voltar à home ASF</a></p>
-</section>
-
-<div class="card" id="visualizacao-guiada"><h2>Visualização Guiada 🌊</h2><p>Dois minutos para ensaiar escolhas realistas e recuperar o foco. Faça somente em terra firme, em local seguro, mantendo a respiração natural.</p>
-<h3 id="t" style="text-align:center;font-size:2rem">2:00</h3><p id="msg" style="text-align:center;font-style:italic"></p>
-<div style="display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap"><button type="button" id="startTimer" onclick="start()">Começar</button><button type="button" id="pauseTimer" onclick="pauseTimer()" disabled>Pausar</button><button type="button" onclick="resetTimer()">Reiniciar</button></div></div>
-<div class="card"><h2>💜 Afirmação do dia</h2><p id="aff" style="font-size:1.1rem;font-style:italic"></p><button onclick="aff()" style="margin-top:.5rem">Nova afirmação</button></div>
-<div class="card"><p>Combine com respiração: <a href='https://acarolmourad-commits.github.io/asf-respira/'>ASF Respira</a></p></div>
-<div class="card"><h2>🌬️ Respiração</h2><p>Para uma prática breve, confortável e sem prender o ar, conheça o <a href="https://acarolmourad-commits.github.io/asf-respira/">ASF Respira</a>. Não force o ritmo nem faça retenções; interrompa se houver desconforto.</p></div>
-<div class="card"><h2>🧘 Meditação</h2>
-<p><b>Escaneamento corporal</b> — deitada, olhos fechados, passe a atenção pelos pés, pernas, barriga, braços e cabeça. Pode favorecer a percepção de tensões. ⏱️ 5 min, em casa.</p>
-<p><b>Meditação do amanhecer</b> — sente na areia antes do sol nascer, feche os olhos e sinta o ambiente. Energiza a mente para o surf. ⏱️ 10 min, na praia.</p>
-<p><b>Meditação com sons da natureza</b> — ouça sons do mar, ondas e pássaros, focando só no som. Relaxamento profundo e conexão com a natureza. ⏱️ 5–15 min, em qualquer lugar.</p></div>
-<div class="card"><h2>🧪 Visualização</h2>
-<p><b>Visualização da onda perfeita</b> — use a Visualização Guiada aqui em cima desta página (2 min com timer). 🌊</p>
-<p><b>Visualização de sucesso</b> — imagine-se executando nos mínimos detalhes a manobra que quer aprender. Programação mental para o sucesso. ⏱️ 5 min, antes de dormir.</p></div>
-<div class="card"><h2>😌 Relaxamento</h2>
-<p><b>Liberação de tensão nos ombros</b> — levante os ombros até as orelhas, segure 5s, solte de uma vez: 5x. Pode ajudar a perceber e soltar a tensão, sem dor. ⏱️ 2 min, na areia.</p>
-<p><b>Liberação de tensão no rosto</b> — faça uma careta exagerada (abra a boca, feche os olhos), segure 5s e relaxe. Repita. ⏱️ 1 min, em qualquer lugar.</p>
-<p><b>Postura do Wolverine (Yogi Mudra)</b> — sentada, una as plantas dos pés, segure os pés com as mãos e incline-se para frente. Acalma a mente e alivia o estresse. ⏱️ 2 min, na areia.</p></div>
-<div class="card"><h2>🌿 Mindfulness</h2>
-<p><b>Foco no presente</b> — quando a mente divagar, olhe para um ponto (horizonte, água, areia) e foque só nisso. Pode ajudar a direcionar a atenção, sem garantir redução da ansiedade. ⏱️ 30s, em terra firme.</p>
-<p><b>Bondade consigo mesma</b> — mão no coração e diga: "Eu estou bem do jeito que sou". É um convite à autocompaixão; não substitui apoio profissional. ⏱️ 1 min, qualquer momento.</p>
-<p><b>Sinta a água</b> — em terra firme, perceba a temperatura do ar e os sons ao redor. A conexão com a natureza acalma. ⏱️ 10s, em terra firme.</p></div>
-<div class="card"><h2>💪 Afirmações</h2>
-<p><b>Afirmações matinais</b> — diga em voz alta: "Eu sou uma surfista poderosa", "Eu confio no meu corpo", "Eu estou em paz". ⏱️ 2 min, pela manhã. E use a Afirmação do dia aqui do app! 💜</p>
-<p><b>Frases para a água</b> — quando sentir medo: "Eu sou capaz", "Uma onda de cada vez", "Eu pertenço a este mar". Autoconforto nos momentos difíceis.</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. App principal: <a href="https://acarolmourad-commits.github.io/asf-app/">ASF App</a>.</p></div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="hero">
+ <div class="top"><a href="https://asf.surf/">ASF · ASSOCIAÇÃO DE SURF FEMININO</a><a href="https://asf.surf/">Voltar ao site ↗</a></div>
+ <div class="hero-content"><div class="eyebrow">Mente presente · surf consciente</div><h1>🧠 ASF Mental</h1><p>Um espaço para treinar foco, visualizar possibilidades e cultivar uma relação mais gentil com sua jornada no surf — sem cobrança por perfeição.</p><div class="hero-tags"><span>🌊 Visualização</span><span>💜 Autocuidado</span><span>🎯 Foco no processo</span></div></div>
+</header>
+<main id="conteudo">
+ <section class="notice" aria-labelledby="care-title"><h2 id="care-title">💜 Cuidado em primeiro lugar</h2><p>Este é um recurso educativo. Não oferece diagnóstico, tratamento ou atendimento psicológico e não substitui profissionais qualificados. Cada pessoa responde de um jeito: se uma prática aumentar o desconforto, interrompa e escolha outra atividade.</p><p><strong>Segurança no surf:</strong> faça visualizações, meditações e exercícios respiratórios somente em terra firme, em local seguro. Nunca pratique dentro da água, durante a remada ou em situações que exijam atenção ao mar. Não faça hiperventilação nem retenções de ar.</p><p>Em sofrimento persistente, procure apoio profissional. Em risco imediato, ligue 192 (SAMU) ou procure um serviço de urgência. O CVV oferece apoio emocional pelo 188, gratuitamente, 24 horas.</p></section>
+ <div class="section-title"><h2>Preparação mental para o surf</h2><p>Pequenas práticas para desenvolver atenção e confiança sem transformar o esporte em uma cobrança.</p></div>
+ <section class="card" aria-labelledby="guide-title"><div class="eyeline">Guia ASF · 5 práticas</div><h2 id="guide-title">Mental de competidora: treine o processo</h2><p>Não é preciso imaginar uma bateria perfeita. Visualize decisões realistas, respeite seu nível e concentre-se no que está sob seu controle.</p>
+ <div class="guide-grid">
+  <article class="guide"><h3>01 · Filme mental</h3><p>Em casa, imagine observar o mar, escolher um posicionamento adequado, remar e conduzir uma onda compatível com seu nível. Inclua também como recuperar o foco após uma tentativa que não saiu como esperado.</p><small>Comece com 2 minutos em terra firme.</small></article>
+  <article class="guide"><h3>02 · Respiração confortável</h3><p>Se for agradável, faça alguns ciclos de respiração natural e confortável, sem forçar o ritmo nem prender o ar. Pare se sentir tontura, falta de ar ou desconforto.</p><small><a href="https://acarolmourad-commits.github.io/asf-respira/">Conheça o ASF Respira</a>.</small></article>
+  <article class="guide"><h3>03 · Âncora positiva</h3><p>Recorde uma sessão em que se sentiu presente. Associe essa lembrança a um gesto simples e uma palavra como “presença”. Use como lembrete, sem exigir que o medo ou a ansiedade desapareçam.</p><small>Escolha uma palavra que faça sentido para você.</small></article>
+  <article class="guide"><h3>04 · Foco no processo</h3><p>Troque “preciso ganhar” por uma ação observável: ler o mar, escolher uma onda adequada ou recuperar o foco após cada tentativa.</p><small>Metas realistas ajudam a orientar suas escolhas; não garantem resultados.</small></article>
+  <article class="guide"><h3>05 · Revisão gentil</h3><p>Depois da sessão, registre uma decisão de que gostou e algo que gostaria de experimentar no próximo treino. Reconheça o aprendizado sem se julgar.</p><small>Uma nota breve já é suficiente.</small></article>
+ </div>
+ <h3>Uma rotina pré-bateria possível</h3><ol><li><b>Antes:</b> confira condições, equipamento e plano com sua equipe.</li><li><b>Aquecimento:</b> prepare o corpo progressivamente, de acordo com sua orientação técnica.</li><li><b>Visualização:</b> em terra firme e em local seguro, ensaie decisões e respostas a imprevistos.</li><li><b>Intenção:</b> escolha uma meta de processo que dependa de você.</li><li><b>Na água:</b> mantenha atenção no mar, olhos abertos e prioridade total à segurança.</li></ol>
+ </section>
+ <section class="card timer-card" id="visualizacao-guiada" aria-labelledby="timer-title"><div class="eyeline" style="color:#f4b8d7">Prática guiada · 2 minutos</div><h2 id="timer-title">Visualização consciente 🌊</h2><p>Somente em terra firme, em local seguro. Mantenha a respiração natural e os olhos abertos ou fechados conforme se sentir confortável.</p><div class="timer-display" id="timerDisplay" aria-live="off">2:00</div><p class="timer-message" id="timerMessage" aria-live="polite">Quando estiver pronta, comece. Você pode pausar ou encerrar a qualquer momento.</p><div class="actions"><button class="primary-btn" type="button" id="startTimer">Começar</button><button type="button" id="pauseTimer" disabled>Pausar</button><button type="button" id="resetTimer">Reiniciar</button></div><p class="progress-note" id="timerProgress">A prática é opcional. Não há desempenho certo ou errado.</p></section>
+ <section class="card affirmation" aria-labelledby="affirm-title"><div class="eyeline">Lembrete do dia</div><h2 id="affirm-title">💜 Uma palavra de incentivo</h2><blockquote id="affirmationText">“Posso aprender no meu ritmo.”</blockquote><button class="soft-button" type="button" id="newAffirmation">Outra mensagem</button></section>
+ <div class="section-title"><h2>Explore outras práticas</h2><p>Escolha somente o que fizer sentido hoje. Não é necessário fazer tudo.</p></div>
+ <section class="card"><h2>🧘 Atenção plena e relaxamento</h2><h3>Escaneamento corporal</h3><p>Em casa, sente-se ou deite-se confortavelmente e perceba, sem julgar, as sensações em diferentes partes do corpo. Não precisa mudar nada. Interrompa se ficar desconfortável.</p><h3>Relaxamento dos ombros e rosto</h3><p>Perceba se está contraindo os ombros ou a mandíbula. Solte suavemente, sem movimentos bruscos, dor ou esforço.</p><h3>Mindfulness em terra firme</h3><p>Observe por alguns instantes os sons, as cores e as sensações ao redor. Se a atenção se dispersar, retorne gentilmente ao que está percebendo.</p><div class="callout warning"><b>Importante:</b> não faça práticas de olhos fechados na praia junto à água, em pedras, costões ou locais onde precise observar o ambiente. Escolha um espaço seguro, longe da linha d’água.</div></section>
+ <section class="card"><h2>🎯 Visualização e afirmações</h2><h3>Visualize uma decisão, não uma onda perfeita</h3><p>Imagine uma situação possível de treino: observar as condições, escolher se vai entrar, ajustar sua posição ou decidir esperar. Visualize também como pode agir quando algo não acontece como planejou.</p><h3>Frases de apoio</h3><ul><li>“Uma onda de cada vez.”</li><li>“Posso respeitar meus limites.”</li><li>“Meu valor não depende do resultado.”</li><li>“Posso aprender no meu ritmo.”</li></ul><p>Use frases que pareçam verdadeiras e acolhedoras para você. Não é preciso repetir afirmações que não combinam com o que está sentindo.</p></section>
+ <section class="card"><h2>🤝 Quando buscar apoio</h2><p>Se ansiedade, tristeza, medo ou pressão estiverem afetando sua rotina, seu sono ou sua relação com o surf, conversar com uma psicóloga ou outro profissional qualificado pode ajudar. Pedir apoio é parte do cuidado, não sinal de fraqueza.</p><p>Em uma crise ou risco imediato, procure atendimento de urgência. No Brasil: SAMU 192. Para apoio emocional, CVV 188.</p></section>
+ <section class="card"><h2>🌐 Continue sua jornada ASF</h2><p>Explore outras ferramentas do ecossistema para complementar sua preparação, sempre respeitando seus limites e as condições do mar.</p><div class="links"><a href="https://acarolmourad-commits.github.io/asf-respira/">ASF Respira</a><a href="https://acarolmourad-commits.github.io/asf-seguranca/">ASF Segurança</a><a href="https://acarolmourad-commits.github.io/asf-treino/">ASF Treino</a><a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a><a href="https://asf.surf/">Site ASF</a></div></section>
 </main>
-<div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
-<script>
-function readXP(){try{return Math.max(0,parseInt(localStorage.getItem('asf_xp')||'0',10)||0);}catch(e){return 0;}}
-function addXP(n){try{localStorage.setItem('asf_xp',String(readXP()+n));}catch(e){}document.getElementById('xp').textContent=readXP();}
-document.getElementById('xp').textContent=readXP();
-const A=['Posso aprender no meu ritmo.','Uma onda de cada vez.','Meu valor não depende do resultado.','Cada sessão traz um aprendizado.','Posso reconhecer meus limites.','Confiança também é respeitar a segurança.'];
-function aff(){document.getElementById('aff').textContent='“'+A[Math.floor(Math.random()*A.length)]+'”';}aff();
-const M=['Acomode-se em um lugar seguro, em terra firme.','Imagine observar as condições com atenção.','Visualize uma escolha adequada ao seu nível.','Imagine adaptar o plano diante de um imprevisto.','Encerre reconhecendo o que está sob seu controle.'];
-let remaining=120,interval=null,running=false,completed=false;
-function renderTimer(){document.getElementById('t').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');}
-function stopTimer(){if(interval!==null){clearInterval(interval);interval=null;}running=false;document.getElementById('pauseTimer').disabled=true;}
-function tick(){remaining=Math.max(0,remaining-1);renderTimer();document.getElementById('msg').textContent=M[Math.min(4,Math.floor((120-remaining)/24))];if(remaining===0){stopTimer();completed=true;document.getElementById('startTimer').disabled=true;document.getElementById('msg').textContent='Prática concluída. Leve consigo uma intenção realista para o próximo treino.';addXP(10);}}
-function start(){if(running||completed)return;running=true;document.getElementById('startTimer').disabled=true;document.getElementById('pauseTimer').disabled=false;interval=setInterval(tick,1000);}
-function pauseTimer(){if(!running)return;stopTimer();document.getElementById('startTimer').disabled=false;document.getElementById('startTimer').textContent='Retomar';document.getElementById('msg').textContent='Pausa. Retome quando quiser.';}
-function resetTimer(){stopTimer();remaining=120;completed=false;renderTimer();document.getElementById('startTimer').disabled=false;document.getElementById('startTimer').textContent='Começar';document.getElementById('msg').textContent='Quando estiver pronta, comece.';}
-renderTimer();</script>
-
-<!-- ASF Ecossistema Nav v3 (rede completa, 23 sites) -->
+<div class="xp" aria-label="Pontos de experiência">⭐ XP: <span id="xpValue">0</span></div>
+<footer>ASF — Associação de Surf Feminino · <a href="https://asf.surf/">asf.surf</a> · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html">Termos</a></footer>
 <script>
 (function(){
-  function injectNav(){
-    if(document.querySelector('.asf-sat-nav'))return;
-    var old=document.querySelector('.asf-rede-nav');if(old)old.remove();
-    var sites=[["asf-app","\u{1F30A} App"],["asf-praias","\u{1F3D6}\uFE0F Praias"],["asf-previsao","\u{1F4C8} Previs\u00E3o"],["asf-treino","\u{1F3CB}\uFE0F Treino"],["asf-eventos","\u{1F4C5} Eventos"],["asf-glossario","\u{1F4D6} Gloss\u00E1rio"],["asf-comunidade","\u{1F4AC} Comunidade"],["asf-seguranca","\u{1F6FA} Seguran\u00E7a"],["asf-equipamento","\u{1F3C4}\u200D\u2640\uFE0F Equipamento"],["asf-quiz","\u{1F9E0} Quiz"],["asf-nutricao","\u{1F957} Nutri\u00E7\u00E3o"],["asf-viagens","\u{2708}\uFE0F Viagens"],["asf-historia","\u{1F3C6} Hist\u00F3ria"],["asf-bemestar","\u{1F9D8}\u200D\u2640\uFE0F Bem-estar"],["asf-ranking","\u{1F947} Ranking"],["asf-diario","\u{1F4D3} Di\u00E1rio"],["asf-respira","\u{1FAC1} Respira"],["asf-volume","\u{1F4D0} Volume"],["asf-yoga","\u{1F9D8} Yoga"],["asf-sos","\u{1F198} SOS"],["asf-eco","\u{1F331} Eco"],["asf-kids","\u{1F9D2} Kids"],["asf-mental","\u{1F9E0} Mental"]];
-    var nav=document.createElement('nav');
-    nav.className='asf-sat-nav';
-    nav.setAttribute('aria-label','Ecossistema ASF');
-    nav.style.cssText='background:linear-gradient(135deg,#0ea5e9,#6366f1);padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.35rem;justify-content:center;position:sticky;top:0;z-index:10000;';
-    sites.forEach(function(s){
-      var a=document.createElement('a');
-      a.href='https://acarolmourad-commits.github.io/'+s[0]+'/';
-      a.textContent=s[1];
-      a.style.cssText='color:#e0f2fe;text-decoration:none;font-weight:600;font-size:.75rem;padding:.28rem .55rem;border-radius:999px;background:rgba(255,255,255,.12);font-family:inherit;';
-      a.onmouseover=function(){a.style.background='rgba(255,255,255,.35)';};
-      a.onmouseout=function(){a.style.background='rgba(255,255,255,.12)';};
-      nav.appendChild(a);
-    });
-    document.body.insertBefore(nav,document.body.firstChild);
-  }
-  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',injectNav);}else{injectNav();}
+ const xpEl=document.getElementById('xpValue');
+ function readXP(){try{return Math.max(0,parseInt(localStorage.getItem('asf_xp')||'0',10)||0)}catch(e){return 0}}
+ function addXP(n){try{localStorage.setItem('asf_xp',String(readXP()+n))}catch(e){}xpEl.textContent=readXP()}
+ xpEl.textContent=readXP();
+ const affirmations=['Posso aprender no meu ritmo.','Uma onda de cada vez.','Meu valor não depende do resultado.','Cada sessão traz um aprendizado.','Posso reconhecer meus limites.','Confiança também é respeitar a segurança.'];
+ const affirmationText=document.getElementById('affirmationText');
+ document.getElementById('newAffirmation').addEventListener('click',function(){let next=affirmations[Math.floor(Math.random()*affirmations.length)];if(affirmations.length>1&&affirmationText.textContent.includes(next))next=affirmations[(affirmations.indexOf(next)+1)%affirmations.length];affirmationText.textContent='“'+next+'”'});
+ const prompts=['Encontre uma posição confortável em um local seguro, em terra firme.','Imagine observar as condições do mar com atenção e calma.','Visualize uma escolha adequada ao seu nível e às condições.','Imagine adaptar seu plano diante de um imprevisto.','Encerre reconhecendo uma atitude que está sob seu controle.'];
+ let remaining=120,interval=null,running=false,completed=false;
+ const display=document.getElementById('timerDisplay'),message=document.getElementById('timerMessage'),start=document.getElementById('startTimer'),pause=document.getElementById('pauseTimer');
+ function render(){display.textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0')}
+ function stop(){if(interval!==null){clearInterval(interval);interval=null}running=false;pause.disabled=true}
+ function tick(){remaining=Math.max(0,remaining-1);render();message.textContent=prompts[Math.min(4,Math.floor((120-remaining)/24))];if(remaining===0){stop();completed=true;start.disabled=true;message.textContent='Prática concluída. Leve consigo uma intenção realista para o próximo treino.';addXP(10)}}
+ start.addEventListener('click',function(){if(running||completed)return;running=true;start.disabled=true;pause.disabled=false;start.textContent='Em andamento';interval=setInterval(tick,1000)});
+ pause.addEventListener('click',function(){if(!running)return;stop();start.disabled=false;start.textContent='Retomar';message.textContent='Pausa. Retome quando quiser ou encerre a prática.'});
+ document.getElementById('resetTimer').addEventListener('click',function(){stop();remaining=120;completed=false;render();start.disabled=false;start.textContent='Começar';message.textContent='Quando estiver pronta, comece. Você pode pausar a qualquer momento.'});
+ render();
 })();
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
-  <script src="https://acarolmourad-commits.github.io/asf-app/asf-redesign.js" defer></script>
-</body>
-</html>
+<script src="https://acarolmourad-commits.github.io/asf-app/asf-redesign.js" defer></script>
+</body></html>
